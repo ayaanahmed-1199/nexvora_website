@@ -1,5 +1,15 @@
 import React, { useState } from "react";
 import logo from "../assets/Nexvora logo.png";
+import { 
+  Zap, 
+  Database, 
+  ShoppingCart, 
+  Brain, 
+  Globe, 
+  Palette, 
+  Code, 
+  Smartphone 
+} from "lucide-react";
 
 export default function Hero() {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -104,32 +114,32 @@ export default function Hero() {
           <div className="relative z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-blue-600 via-cyan-500 to-indigo-500 p-1 shadow-[0_0_50px_rgba(0,163,255,0.4)] flex items-center justify-center transition-transform hover:scale-110 cursor-pointer">
             <a
               href="#"
-              className="flex items-center p-2 w-24 h-24 flex items-center justify-center rounded-3xl bg-slate-100/90 shadow-md border border-white/20 "
+              className="flex items-center p-2 w-24 h-24 justify-center rounded-3xl bg-slate-100/90 shadow-md border border-white/20"
             >
               <img
                 src={logo}
                 alt="Nexvora Technologies Logo"
-                className="h-24 w-auto object-contain "
+                className="h-24 w-auto object-contain"
               />
             </a>
           </div>
 
           {/* INNER CIRCULAR ORBIT RING (Rotates Clockwise) */}
           <div className="absolute w-[220px] h-[220px] sm:w-[260px] sm:h-[260px] rounded-full animate-orbit-inner pointer-events-none flex items-center justify-center">
-            {/* Inner Badge 1: Automation */}
+            {/* Inner Badge 1: Automation (Zap) */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-inner">
-                <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-sm hover:border-cyan-400 hover:scale-125 transition-all scale-110">
-                  ⚡
+                <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-cyan-400 hover:border-cyan-400 hover:scale-125 transition-all scale-110">
+                  <Zap className="w-5 h-5" />
                 </div>
               </div>
             </div>
 
-            {/* Inner Badge 2: SaaS Platforms */}
+            {/* Inner Badge 2: SaaS Platforms (Database) */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-inner">
-                <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-sm hover:border-cyan-400 hover:scale-125 transition-all scale-110">
-                  🛢️
+                <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-cyan-400 hover:border-cyan-400 hover:scale-125 transition-all scale-110">
+                  <Database className="w-5 h-5" />
                 </div>
               </div>
             </div>
@@ -137,67 +147,67 @@ export default function Hero() {
 
           {/* OUTER CIRCULAR ORBIT RING (Rotates Clockwise) */}
           <div className="absolute w-[360px] h-[360px] sm:w-[440px] sm:h-[440px] rounded-full animate-orbit-outer pointer-events-none flex items-center justify-center">
-            {/* Outer Badge 1: E-Commerce (Top) */}
+            {/* Outer Badge 1: E-Commerce (ShoppingCart) */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-pink-500 to-purple-500 p-0.5 shadow-lg shadow-purple-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-lg">
-                    🛒
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-pink-400">
+                    <ShoppingCart className="w-5 h-5" />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Outer Badge 2: AI Services (Top Right) */}
+            {/* Outer Badge 2: AI Services (Brain) */}
             <div className="absolute top-[24%] right-[6%] translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-500 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-lg">
-                    🧠
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-cyan-400">
+                    <Brain className="w-5 h-5" />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Outer Badge 3: Web Dev (Right) */}
+            {/* Outer Badge 3: Web Dev (Globe) */}
             <div className="absolute top-[20%] left-0 translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-500 to-cyan-400 p-0.5 shadow-lg shadow-blue-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-lg">
-                    🌐
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-blue-400">
+                    <Globe className="w-5 h-5" />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Outer Badge 4: UI/UX (Bottom Right) */}
+            {/* Outer Badge 4: UI/UX (Palette) */}
             <div className="absolute bottom-[24%] right-[8%] translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-fuchsia-500 to-pink-500 p-0.5 shadow-lg shadow-fuchsia-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-lg">
-                    🎨
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-fuchsia-400">
+                    <Palette className="w-5 h-5" />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Outer Badge 5: Custom Systems (Bottom) */}
+            {/* Outer Badge 5: Custom Systems (Code) */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-600 to-indigo-500 p-0.5 shadow-lg shadow-indigo-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-xs font-mono font-bold text-cyan-400">
-                    &lt;/&gt;
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-indigo-400">
+                    <Code className="w-5 h-5" />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Outer Badge 6: App Dev (Left) */}
+            {/* Outer Badge 6: App Dev (Smartphone) */}
             <div className="absolute bottom-[16%] left-[6%] -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-pink-500 to-rose-400 p-0.5 shadow-lg shadow-rose-500/30 hover:scale-110 transition-transform flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-lg">
-                    📱
+                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-rose-400">
+                    <Smartphone className="w-5 h-5" />
                   </div>
                 </div>
               </div>
