@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0052FF;
+  --color-brand-cyan: #00A3FF;
+  --color-brand-dark: #0F141C;
+  --color-brand-midnight: #090D16;
+}
+
+/* Rotates the orbit ring clockwise */
+@keyframes spinClockwise {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Counter-rotates the badge so icons stay perfectly upright */
+@keyframes spinCounterClockwise {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.animate-orbit-outer {
+  animation: spinClockwise 25s linear infinite;
+}
+
+.animate-orbit-inner {
+  animation: spinClockwise 18s linear infinite;
+}
+
+.animate-counter-rotate-outer {
+  animation: spinCounterClockwise 25s linear infinite;
+}
+
+.animate-counter-rotate-inner {
+  animation: spinCounterClockwise 18s linear infinite;
+}
