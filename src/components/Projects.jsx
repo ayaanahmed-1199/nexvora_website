@@ -55,7 +55,7 @@ export default function Projects() {
                 </p>
               </div>
 
-              {/* Project Image Preview Container */}
+              {/* Project Image */}
               <div className="relative w-full h-52 sm:h-60 rounded-xl overflow-hidden border border-slate-800 bg-slate-900">
                 <img 
                   src={proj.img} 
@@ -63,7 +63,6 @@ export default function Projects() {
                   className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
                 
-                {/* Subtle Gradient & Glass Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity pointer-events-none" />
                 
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-mono text-cyan-400 bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-800/80">

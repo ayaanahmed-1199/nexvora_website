@@ -10,19 +10,19 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 sm:px-12 grid grid-cols-1 md:grid-cols-4 gap-10">
         <div>
           <a href="#" className="flex items-center gap-3 group">
-            {/* Rounded Container Zooming on the N Graphic */}
+            {/* Brand Logo Image */}
             <a
               href="#"
-              className="flex items-center p-2 rounded-xl bg-slate-100/90 shadow-md border border-white/20 hover:scale-105 transition-transform"
+              className="flex items-center justify-center h-24 w-24 p-2 rounded-xl hover:scale-105 transition-transform  bg-slate-100/90 shadow-md border border-white/2"
             >
               <img
                 src={logo}
                 alt="Nexvora Technologies Logo"
-                className="h-8 w-auto object-contain scale-[1.5]"
+                className="h-16 w-auto object-contain scale-[1.5] rounded-xl"
               />
             </a>
 
-            {/* Clear, Crisp Brand Name */}
+            {/* Brand Name */}
             <div className="flex flex-col">
               <span className="text-xl font-bold tracking-wider text-white leading-none">
                 NEXVORA

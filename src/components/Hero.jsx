@@ -25,9 +25,9 @@ export default function Hero() {
   return (
     <section
       onMouseMove={handleMouseMove}
-      className="relative min-h-screen w-full bg-slate-950 text-white overflow-hidden flex items-center justify-center pt-28 pb-20 select-none"
+      className="relative min-h-screen w-full bg-slate-950 text-white overflow-hidden flex items-center justify-center pt-36 md:pt-44 pb-20 select-none"
     >
-      {/* Interactive Cursor Glow */}
+      {/* Cursor Glow Effect*/}
       <div
         className="pointer-events-none absolute inset-0 transition-opacity duration-300"
         style={{
@@ -35,11 +35,11 @@ export default function Hero() {
         }}
       />
 
-      {/* Grid Background */}
+      {/* Hero Background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-20 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-6 sm:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center justify-center">
-        {/* Left Column: Hero Content */}
+        {/* Left Column */}
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left gap-6 z-10">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-cyan-400 text-xs font-semibold tracking-wide cursor-pointer hover:bg-blue-500/20 transition-all">
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
@@ -104,13 +104,11 @@ export default function Hero() {
 
         {/* Right Column: Circular Solar Orbit */}
         <div className="relative flex items-center justify-center min-h-[480px] sm:min-h-[520px] w-full">
-          {/* Static Inner Orbit Ring Line */}
           <div className="absolute w-[220px] h-[220px] sm:w-[260px] sm:h-[260px] rounded-full border border-slate-800/60 pointer-events-none" />
 
-          {/* Static Outer Orbit Ring Line */}
           <div className="absolute w-[360px] h-[360px] sm:w-[440px] sm:h-[440px] rounded-full border border-slate-800/80 pointer-events-none" />
 
-          {/* Center Stationary Nexvora Badge */}
+          {/* Center Nexvora Badge */}
           <div className="relative z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-blue-600 via-cyan-500 to-indigo-500 p-1 shadow-[0_0_50px_rgba(0,163,255,0.4)] flex items-center justify-center transition-transform hover:scale-110 cursor-pointer">
             <a
               href="#"
@@ -124,9 +122,9 @@ export default function Hero() {
             </a>
           </div>
 
-          {/* INNER CIRCULAR ORBIT RING (Rotates Clockwise) */}
+          {/* INNER CIRCULAR ORBIT RING */}
           <div className="absolute w-[220px] h-[220px] sm:w-[260px] sm:h-[260px] rounded-full animate-orbit-inner pointer-events-none flex items-center justify-center">
-            {/* Inner Badge 1: Automation (Zap) */}
+            {/* Inner Badge 1 */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-inner">
                 <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-cyan-400 hover:border-cyan-400 hover:scale-125 transition-all scale-110">
@@ -135,7 +133,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Inner Badge 2: SaaS Platforms (Database) */}
+            {/* Inner Badge 2 */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-inner">
                 <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 shadow-md flex items-center justify-center text-cyan-400 hover:border-cyan-400 hover:scale-125 transition-all scale-110">
@@ -145,9 +143,9 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* OUTER CIRCULAR ORBIT RING (Rotates Clockwise) */}
+          {/* OUTER CIRCULAR ORBIT RING*/}
           <div className="absolute w-[360px] h-[360px] sm:w-[440px] sm:h-[440px] rounded-full animate-orbit-outer pointer-events-none flex items-center justify-center">
-            {/* Outer Badge 1: E-Commerce (ShoppingCart) */}
+            {/* Outer Badge 1 */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-pink-500 to-purple-500 p-0.5 shadow-lg shadow-purple-500/30 hover:scale-110 transition-transform flex items-center justify-center">
@@ -158,7 +156,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Outer Badge 2: AI Services (Brain) */}
+            {/* Outer Badge 2 */}
             <div className="absolute top-[24%] right-[6%] translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-500 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/30 hover:scale-110 transition-transform flex items-center justify-center">
@@ -169,7 +167,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Outer Badge 3: Web Dev (Globe) */}
+            {/* Outer Badge 3 */}
             <div className="absolute top-[20%] left-0 translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-500 to-cyan-400 p-0.5 shadow-lg shadow-blue-500/30 hover:scale-110 transition-transform flex items-center justify-center">
@@ -180,7 +178,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Outer Badge 4: UI/UX (Palette) */}
+            {/* Outer Badge 4*/}
             <div className="absolute bottom-[24%] right-[8%] translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-fuchsia-500 to-pink-500 p-0.5 shadow-lg shadow-fuchsia-500/30 hover:scale-110 transition-transform flex items-center justify-center">
@@ -191,7 +189,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Outer Badge 5: Custom Systems (Code) */}
+            {/* Outer Badge 5 */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-600 to-indigo-500 p-0.5 shadow-lg shadow-indigo-500/30 hover:scale-110 transition-transform flex items-center justify-center">
@@ -202,7 +200,7 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Outer Badge 6: App Dev (Smartphone) */}
+            {/* Outer Badge 6*/}
             <div className="absolute bottom-[16%] left-[6%] -translate-x-1/2 -translate-y-1/2 pointer-events-auto cursor-pointer">
               <div className="animate-counter-rotate-outer">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-pink-500 to-rose-400 p-0.5 shadow-lg shadow-rose-500/30 hover:scale-110 transition-transform flex items-center justify-center">

@@ -40,39 +40,26 @@ export default function Navbar({ lang, setLang }) {
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 h-30 ${
         scrolled
           ? "bg-slate-900/90 backdrop-blur-md border-b border-slate-800 shadow-xl py-3"
-          : "bg-transparent py-5"
+          : "bg-transparent py-5 h-30"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-12 flex items-center justify-between">
         {/* Brand Logo Image */}
-        <a href="#" className="flex items-center gap-3 group">
-          {/* Rounded Container Zooming on the N Graphic */}
           <a
             href="#"
-            className="flex items-center p-2 rounded-xl bg-slate-100/90 shadow-md border border-white/20 hover:scale-105 transition-transform"
+            className="flex items-center justify-center h-24 w-24 p-2 rounded-xl hover:scale-105 transition-transform  bg-slate-100/90 shadow-md border border-white/2"
           >
             <img
               src={logo}
               alt="Nexvora Technologies Logo"
-              className="h-8 w-auto object-contain scale-[1.5]"
+              className="h-16 w-auto object-contain scale-[1.5] rounded-xl"
             />
           </a>
 
-          {/* Clear, Crisp Brand Name */}
-          <div className="flex flex-col">
-            <span className="text-xl font-bold tracking-wider text-white leading-none">
-              NEXVORA
-            </span>
-            <span className="text-[10px] tracking-widest text-cyan-400 font-semibold mt-1">
-              TECHNOLOGIES
-            </span>
-          </div>
-        </a>
-
-        {/* Desktop Navigation Links */}
+        {/* Navigation Tabs */}
         <nav className="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
           <div
             className="relative py-2 cursor-pointer"
@@ -96,7 +83,7 @@ export default function Navbar({ lang, setLang }) {
               </svg>
             </span>
 
-            {/* Mega Dropdown Menu */}
+            {/* Services Drop Down */}
             {isServicesOpen && (
               <div className="absolute top-full -left-20 w-[600px] bg-white text-slate-900 rounded-2xl shadow-2xl p-6 grid grid-cols-2 gap-3 border border-slate-200">
                 {servicesList.map((service, index) => (
@@ -142,7 +129,7 @@ export default function Navbar({ lang, setLang }) {
           </a>
         </nav>
 
-        {/* Right Tools */}
+        {/* Right Sides Tools */}
         <div className="flex items-center gap-4">
           <select
             value={lang}
